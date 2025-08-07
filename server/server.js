@@ -6,7 +6,11 @@ require('dotenv').config();
 const app = express();
 
 // Middlewares
-app.use(cors());
+//app.use(cors());
+app.use(cors({
+  origin: "https://mini-linkedin-4zon-3ikqyy46b-sunkara-amrutha-varshinis-projects.vercel.app",
+  credentials: true
+}));
 app.use(express.json());
 
 // Routes
