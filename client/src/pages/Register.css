@@ -1,0 +1,18 @@
+.register-page {
+  background-image: url('https://images.unsplash.com/photo-1600267165864-48e4d4b8203b?auto=format&fit=crop&w=1740&q=80');
+
+
+
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.glass-box {
+  background: rgba(119, 97, 97, 0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
