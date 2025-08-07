@@ -11,7 +11,7 @@ function CreatePost() {
     try {
       const token = localStorage.getItem('token');
       await axios.post(
-        'http://localhost:5000/api/posts',
+        'https://mini-linkedin-1-78xx.onrender.com/posts',
         { content },
         { headers: { Authorization: `Bearer ${token}` } }
       );

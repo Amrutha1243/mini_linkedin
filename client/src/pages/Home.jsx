@@ -17,7 +17,7 @@ const HomePage = () => {
 
   const fetchPosts = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/posts', {
+      const response = await axios.get('https://mini-linkedin-1-78xx.onrender.com/posts', {
         headers: { Authorization: `Bearer ${token}` }
       });
       setPosts(response.data || []);
@@ -29,7 +29,7 @@ const HomePage = () => {
   const handleLike = async (postId) => {
     try {
       const res = await axios.put(
-        `http://localhost:5000/api/posts/${postId}/like`,
+        `https://mini-linkedin-1-78xx.onrender.com/posts/${postId}/like`,
         {},
         { headers: { Authorization: `Bearer ${token}` } }
       );
@@ -52,7 +52,7 @@ const HomePage = () => {
 
     try {
       const res = await axios.post(
-        `http://localhost:5000/api/posts/${postId}/comment`,
+        `https://mini-linkedin-1-78xx.onrender.com/posts/${postId}/comment`,
         { text: commentText },
         { headers: { Authorization: `Bearer ${token}` } }
       );
